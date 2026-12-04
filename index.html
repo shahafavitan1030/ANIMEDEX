@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover anime characters, explore their stories, and save your favorites with ANIMEDEX.">
+  <title>ANIMEDEX — Discover Anime Characters</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR ANIME CHARACTER ENCYCLOPEDIA</span>
+        <h1>Every character<br><span>has a story.</span></h1>
+        <p>Explore characters from the anime worlds you love. Discover new favorites, learn their stories, and build your own collection.</p>
+        <form class="hero-search" id="home-search">
+          <span aria-hidden="true">⌕</span><input id="home-query" type="search" placeholder="Search an anime character..." aria-label="Search anime characters">
+          <button class="button button-dark" type="submit">Explore</button>
+        </form>
+        
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><div class="art-card-top">ANIMEDEX <span>001</span></div><div class="art-symbol">ア</div><div class="art-card-bottom">DISCOVER<br>YOUR NEXT FAVORITE</div></div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">START EXPLORING</span><h2>Find your next favorite</h2></div><a class="text-link" href="characters.html">Browse all characters <span>→</span></a></div>
+      <div class="quick-searches">
+        <a href="characters.html?q=Naruto">Naruto</a><a href="characters.html?q=One%20Piece">One Piece</a><a href="characters.html?q=Gojo">Gojo</a><a href="characters.html?q=Attack%20on%20Titan">Attack on Titan</a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">COMMUNITY FAVORITES</span><h2>Popular characters</h2><p class="muted">A selection of characters people are exploring.</p></div><a class="text-link" href="characters.html">View collection <span>→</span></a></div>
+      <div id="popular-grid" class="character-grid"><div class="loading-state">Loading characters<span class="loading-dots">...</span></div></div>
+      <p id="home-error" class="error-message" hidden></p>
+    </section>
+
+    <section class="callout">
+      <div><span class="eyebrow">YOUR PERSONAL COLLECTION</span><h2>Keep the characters<br>you love close.</h2><p>Save favorites on this device and come back to them anytime.</p></div>
+      <a class="button button-dark" href="favorites.html">Open my favorites <span>→</span></a>
+    </section>
+
+    <section class="work-contact" aria-labelledby="work-title">
+      <div class="work-contact-mark" aria-hidden="true">✳</div>
+      <div class="work-contact-copy">
+        <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+        <h2 id="work-title">יש לכם רעיון לפרויקט?</h2>
+        <p>אני מזמין אתכם להכיר את השירותים שלי ולבדוק איך אפשר להפוך את הרעיון שלכם לפרויקט אמיתי.</p>
+      </div>
+      <a class="button button-light" href="work.html">לפרטים והזמנת פרויקט <span>↗</span></a>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script><script src="assets/js/home.js"></script>
+</body></html>
